@@ -29,6 +29,7 @@ do -- UI
 	local flingtype = SettingsTab:NewLabel('Fling type: ' .. Global.FlingType)
 	SettingsTab:NewLabel('Note: Fling v1 is buggy v2 is the recreated one')
 	local cwScriptsTab = Pendulum:NewTab('Coffeeware')
+	local DonutTab = Pendulum:NewTab("DonutWare") -- dude why u skid
 	
 	UserInputService.InputBegan:Connect(function(Input,Typing)
 		if Input.KeyCode == Enum.KeyCode.L and not Typing and UserInputService:IsKeyDown(Enum.KeyCode.LeftShift) then
@@ -40,6 +41,28 @@ do -- UI
 			end
 		end
 	end)
+
+	do -- DonutWare
+	DonutTab:NewButton("StrawBerry Neko", "She is fast.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/FurryNeko.lua"))()
+	end)
+
+	DonutTab:NewButton("White Neko", "Normal neko.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/nekov4.lua"))()
+	end)
+
+	DonutTab:NewButton("Neko V5", "Normal neko.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/nekov5.lua"))()
+	end)
+
+	DonutTab:NewButton("Neko V6", "Normal neko.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Nekov6.lua"))()
+	end)
+
+	DonutTab:NewButton("Neko Anims", "Normal neko.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/neko.lua"))()
+	end)
+end
 	
 	do -- Reanimation Setting
 	SettingsTab:NewButton("Pendulum fling NEW", "New fling", function()
