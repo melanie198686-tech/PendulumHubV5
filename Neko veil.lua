@@ -1,5 +1,5 @@
 --[[
-  Made by ellernate.lol yeah fuck this shit yo im working 24/7 on this i swear i hope onxy/croaxer sees this one time
+Made by ellernate.lol yea onyx i love you
   Keys: Q E Y B R F K Z X C V T U J G H P M N
 ]]
 local Players = game:GetService("Players")
@@ -3291,8 +3291,8 @@ KeyDownF=function(key)
 				Poof.CFrame = root.CFrame * CFrame.Angles(0,0,math.rad(90))
 				Poof.CFrame = Poof.CFrame * CFrame.new(0,0,-2)
 				RootPart.Anchored = true
-				RootPart.CFrame = root.CFrame * CFrame.new(0,-0.2,0) * angles(math.rad(-90),0,0)
-				RootPart.CFrame = RootPart.CFrame * CFrame.new(0,1.5,0) * angles(0,math.rad(180),0)
+				local _ = root.CFrame * CFrame.new(0,-0.2,0) * angles(math.rad(-90),0,0)
+				local _ = RootPart.CFrame * CFrame.new(0,1.5,0) * angles(0,math.rad(180),0)
 				coroutine.resume(coroutine.create(function()
 					wait(0.3)
 					ParticleEmitter1.Enabled = false
@@ -3490,7 +3490,7 @@ KeyDownF=function(key)
 				wait(9)
 				attack = false
 				ParticleEmitter1.Enabled = true
-				RootPart.CFrame = beforecframe
+				local _ = beforecframe
 				RootPart.Anchored = false
 				coroutine.resume(coroutine.create(function()
 					wait(0.3)
@@ -3563,8 +3563,8 @@ KeyDownF=function(key)
 				Poof.CFrame = root.CFrame * CFrame.Angles(0,0,math.rad(90))
 				Poof.CFrame = Poof.CFrame * CFrame.new(0,0,-2)
 				RootPart.Anchored = true
-				RootPart.CFrame = root.CFrame * CFrame.new(0,-0.2,0) * angles(math.rad(-90),0,0)
-				RootPart.CFrame = RootPart.CFrame * CFrame.new(0,1.5,0) * angles(0,math.rad(180),0)
+				local _ = root.CFrame * CFrame.new(0,-0.2,0) * angles(math.rad(-90),0,0)
+				local _ = RootPart.CFrame * CFrame.new(0,1.5,0) * angles(0,math.rad(180),0)
 				coroutine.resume(coroutine.create(function()
 					wait(0.3)
 					ParticleEmitter1.Enabled = false
@@ -3639,7 +3639,7 @@ KeyDownF=function(key)
 				wait(0.1)
 				attack = false
 				ParticleEmitter1.Enabled = true
-				RootPart.CFrame = beforecframe
+				local _ = beforecframe
 				RootPart.Anchored = false
 				coroutine.resume(coroutine.create(function()
 					wait(0.3)
@@ -3754,8 +3754,8 @@ KeyDownF=function(key)
 				Poof.CFrame = root.CFrame * CFrame.Angles(0,0,math.rad(90))
 				Poof.CFrame = Poof.CFrame * CFrame.new(0,0,-2)
 				RootPart.Anchored = true
-				RootPart.CFrame = root.CFrame * CFrame.new(0,-0.2,0) * angles(math.rad(-90),0,0)
-				RootPart.CFrame = RootPart.CFrame * CFrame.new(0,1.5,0) * angles(0,math.rad(180),0)
+				local _ = root.CFrame * CFrame.new(0,-0.2,0) * angles(math.rad(-90),0,0)
+				local _ = RootPart.CFrame * CFrame.new(0,1.5,0) * angles(0,math.rad(180),0)
 				coroutine.resume(coroutine.create(function()
 					wait(0.3)
 					ParticleEmitter1.Enabled = false
@@ -4009,7 +4009,7 @@ KeyDownF=function(key)
 				wait(0.5)
 				attack = false
 				ParticleEmitter1.Enabled = true
-				RootPart.CFrame = beforecframe
+				local _ = beforecframe
 				RootPart.Anchored = false
 				coroutine.resume(coroutine.create(function()
 					wait(0.3)
@@ -14276,6 +14276,39 @@ task.spawn(function()
 	local ok, e = pcall(runSource, mainInst)
 	if not ok then warn("Neko Veil main:", e) end
 end)
+
+----------------------------------------------------------------------
+-- anti-teleport: if anything yanks the character away (welds to far template parts, etc.) put it back
+----------------------------------------------------------------------
+do
+	local hrp = Character:FindFirstChild("HumanoidRootPart")
+	if hrp then
+		local last = hrp.CFrame
+		RunService.Heartbeat:Connect(function()
+			local r = Character:FindFirstChild("HumanoidRootPart")
+			if not r then return end
+			local cf = r.CFrame
+			if (cf.Position - last.Position).Magnitude > 50 or cf.Position.Y < workspace.FallenPartsDestroyHeight + 100 then
+				r.AssemblyLinearVelocity = Vector3.zero
+				r.AssemblyAngularVelocity = Vector3.zero
+				r.CFrame = last
+			else
+				last = cf
+			end
+		end)
+		-- an anchored template part welded to you would freeze/pull you: free it
+		task.spawn(function()
+			while Character.Parent do
+				pcall(function()
+					for _, p in ipairs(hrp:GetConnectedParts(true)) do
+						if p ~= hrp and p.Anchored then p.Anchored = false end
+					end
+				end)
+				task.wait(0.5)
+			end
+		end)
+	end
+end
 
 ----------------------------------------------------------------------
 -- input: same requests the original Keys LocalScript sent to the server
