@@ -1,5 +1,5 @@
 --[[
-  Made by ellernate.lol
+  Made by ellernate.lol and got  fixed by ellernate.lol
   Keys: Q E Y B R F K Z X C V T U J G H P M N
 ]]
 local Players = game:GetService("Players")
@@ -20,7 +20,7 @@ local NODES = {
 {3,"Model",1,{{"Name","RLegYes"},{"LevelOfDetail",EN("ModelLevelOfDetail",0)},{"ModelStreamingMode",EN("ModelStreamingMode",0)},{"SerializedOverrides",""}}},
 {4,"Script",3,{{"Name","qPerfectionWeld"},{"SerializedOverrides",""}}},
 {5,"Model",3,{{"Name","RightLeg"},{"LevelOfDetail",EN("ModelLevelOfDetail",0)},{"ModelStreamingMode",EN("ModelStreamingMode",0)},{"SerializedOverrides",""}}},
-{6,"MeshPart",5,{{"MeshId","rbxassetid://556921049"},{"Name","REF"},{"Anchored",true},{"BackSurface",EN("SurfaceType",0)},{"BottomSurface",EN("SurfaceType",0)},{"CanCollide",false},{"CanQuery",true},{"CanTouch",true},{"CastShadow",true},{"CollisionGroup","Default"},{"Color",C3b(33,84,185)},{"DoubleSided",false},{"FrontSurface",EN("SurfaceType",0)},{"InitialSize",V3(1,2.000000238418579,1.0000003576278687)},{"LeftSurface",EN("SurfaceType",0)},{"Locked",false},{"Massless",false},{"Material",EN("Material",800)},{"Reflectance",0},{"RenderFidelity",EN("RenderFidelity",1)},{"RightSurface",EN("SurfaceType",0)},{"SerializedOverrides",""},{"TopSurface",EN("SurfaceType",0)},{"Transparency",1},{"Size",V3(1,2,1)},{"CFrame",CF(-2152.867431640625,-396.2511291503906,6.313753128051758,0,1,0,0,0,-1,-1,0,0)}}},
+{6,"MeshPart",5,{{"MeshId","rbxassetid://556921049"},{"Name","REF"},{"Anchored",true},{"BackSurface",EN("SurfaceType",0)},{"BottomSurface",EN("SurfaceType",0)},{"CanCollide",false},{"CanQuery",true},{"CanTouch",true},{"CastShadow",true},{"CollisionGroup","Default"},{"Color",C3b(33,84,185)},{"DoubleSided",false},{"FrontSurface",EN("SurfaceType",0)},{"InitialSize",V3(1,2.000000238418579,1.0000003576278687)},{"LeftSurface",EN("SurfaceType",0)},{"Locked",false},{"Massless",false},{"Material",EN("Material",800)},{"Reflectance",0},{"RenderFidelity",EN("RenderFidelity",1)},{"RightSurface",EN("SurfaceType",0)},{"SerializedOverrides",""},{"TopSurface",EN("SurfaceType",0)},{"Transparency",1},{"Size",V3(1,2,1)},{"CFrame",CF(-2152.867431640625,-396.2511291503906,6.313753128051758,0,0,1,0,1,0,-1,0,0)}}},
 {7,"MeshPart",5,{{"MeshId","rbxassetid://556921049"},{"Name","hitbox"},{"Anchored",true},{"BackSurface",EN("SurfaceType",0)},{"BottomSurface",EN("SurfaceType",0)},{"CanCollide",false},{"CanQuery",true},{"CanTouch",true},{"CastShadow",true},{"CollisionGroup","Default"},{"Color",C3b(17,17,17)},{"DoubleSided",false},{"FrontSurface",EN("SurfaceType",0)},{"InitialSize",V3(1,2.000000238418579,1.0000003576278687)},{"LeftSurface",EN("SurfaceType",0)},{"Locked",false},{"Massless",false},{"Material",EN("Material",272)},{"Reflectance",0},{"RenderFidelity",EN("RenderFidelity",1)},{"RightSurface",EN("SurfaceType",0)},{"SerializedOverrides",""},{"TopSurface",EN("SurfaceType",0)},{"Transparency",1},{"Size",V3(1.00600004196167,0.653999924659729,1.0099999904632568)},{"CFrame",CF(-2152.867431640625,-396.813720703125,6.313753128051758,-3.396272859390592e-06,9.983360804710628e-10,-1,9.687160940075046e-08,-1,-1.4125950409393795e-10,-1,-9.80517000925829e-08,3.396272859390592e-06)}}},
 {8,"MeshPart",5,{{"MeshId","rbxassetid://556921049"},{"Name","bevel"},{"Anchored",true},{"BackSurface",EN("SurfaceType",0)},{"BottomSurface",EN("SurfaceType",0)},{"CanCollide",false},{"CanQuery",true},{"CanTouch",true},{"CastShadow",true},{"CollisionGroup","Default"},{"Color",C3b(231,231,236)},{"DoubleSided",false},{"FrontSurface",EN("SurfaceType",0)},{"InitialSize",V3(1,2.000000238418579,1.0000003576278687)},{"LeftSurface",EN("SurfaceType",0)},{"Locked",false},{"Massless",false},{"Material",EN("Material",816)},{"Reflectance",0},{"RenderFidelity",EN("RenderFidelity",1)},{"RightSurface",EN("SurfaceType",0)},{"SerializedOverrides",""},{"TopSurface",EN("SurfaceType",0)},{"Transparency",1},{"Size",V3(1.00600004196167,0.07199995964765549,1.0099999904632568)},{"CFrame",CF(-2152.867431640625,-396.4698486328125,6.313753128051758,-3.396272859390592e-06,9.983360804710628e-10,-1,9.687160940075046e-08,-1,-1.4125950409393795e-10,-1,-9.80517000925829e-08,3.396272859390592e-06)}}},
 {9,"MeshPart",5,{{"MeshId","rbxassetid://556921049"},{"Name","bevel"},{"Anchored",true},{"BackSurface",EN("SurfaceType",0)},{"BottomSurface",EN("SurfaceType",0)},{"CanCollide",false},{"CanQuery",true},{"CanTouch",true},{"CastShadow",true},{"CollisionGroup","Default"},{"Color",C3b(237,234,234)},{"DoubleSided",false},{"FrontSurface",EN("SurfaceType",0)},{"InitialSize",V3(1,2.000000238418579,1.0000003576278687)},{"LeftSurface",EN("SurfaceType",0)},{"Locked",false},{"Massless",false},{"Material",EN("Material",272)},{"Reflectance",0},{"RenderFidelity",EN("RenderFidelity",1)},{"RightSurface",EN("SurfaceType",0)},{"SerializedOverrides",""},{"TopSurface",EN("SurfaceType",0)},{"Transparency",1},{"Size",V3(0.8160000443458557,0.15599995851516724,0.6200001239776611)},{"CFrame",CF(-2152.867431640625,-396.813720703125,6.188753128051758,-3.396272859390592e-06,9.983360804710628e-10,-1,9.687160940075046e-08,-1,-1.4125950409393795e-10,-1,-9.80517000925829e-08,3.396272859390592e-06)}}},
@@ -49,7 +49,7 @@ local NODES = {
 {32,"Script",27,{{"Name","qPerfectionWeld"},{"SerializedOverrides",""}}},
 {33,"Model",1,{{"Name","Armor"},{"LevelOfDetail",EN("ModelLevelOfDetail",0)},{"ModelStreamingMode",EN("ModelStreamingMode",0)},{"SerializedOverrides",""}}},
 {34,"Model",33,{{"Name","RightClaw"},{"LevelOfDetail",EN("ModelLevelOfDetail",0)},{"ModelStreamingMode",EN("ModelStreamingMode",0)},{"SerializedOverrides",""}}},
-{35,"MeshPart",34,{{"MeshId","rbxassetid://105262978"},{"Name","MeshPart"},{"Anchored",true},{"BackSurface",EN("SurfaceType",0)},{"BottomSurface",EN("SurfaceType",0)},{"CanCollide",false},{"CanQuery",true},{"CanTouch",true},{"CastShadow",true},{"CollisionGroup","Default"},{"Color",C3b(110,153,202)},{"DoubleSided",false},{"FrontSurface",EN("SurfaceType",0)},{"InitialSize",V3(1.0080749988555908,0.4271239936351776,1.4711500406265259)},{"LeftSurface",EN("SurfaceType",0)},{"Locked",true},{"Massless",true},{"Material",EN("Material",1568)},{"Reflectance",0},{"RenderFidelity",EN("RenderFidelity",1)},{"RightSurface",EN("SurfaceType",0)},{"SerializedOverrides",""},{"TopSurface",EN("SurfaceType",0)},{"Transparency",1},{"Size",V3(0.8080750107765198,0.4271239936351776,1.0711497068405151)},{"CFrame",CF(-2144.179931640625,-399.4068603515625,45.470001220703125,0,0,1,0,1,0,-1,0,0)}}},
+{35,"MeshPart",34,{{"MeshId","rbxassetid://105262978"},{"Name","MeshPart"},{"Anchored",true},{"BackSurface",EN("SurfaceType",0)},{"BottomSurface",EN("SurfaceType",0)},{"CanCollide",false},{"CanQuery",true},{"CanTouch",true},{"CastShadow",true},{"CollisionGroup","Default"},{"Color",C3b(110,153,202)},{"DoubleSided",false},{"FrontSurface",EN("SurfaceType",0)},{"InitialSize",V3(1.0080749988555908,0.4271239936351776,1.4711500406265259)},{"LeftSurface",EN("SurfaceType",0)},{"Locked",true},{"Massless",true},{"Material",EN("Material",1568)},{"Reflectance",0},{"RenderFidelity",EN("RenderFidelity",1)},{"RightSurface",EN("SurfaceType",0)},{"SerializedOverrides",""},{"TopSurface",EN("SurfaceType",0)},{"Transparency",1},{"Size",V3(0.8080750107765198,0.4271239936351776,1.0711497068405151)},{"CFrame",CF(-2144.179931640625,-399.4068603515625,45.470001220703125,0,-1,0,0,0,1,-1,0,0)}}},
 {36,"Part",34,{{"Name","Handle"},{"Anchored",true},{"BackSurface",EN("SurfaceType",0)},{"BottomSurface",EN("SurfaceType",0)},{"CanCollide",false},{"CanQuery",true},{"CanTouch",true},{"CastShadow",true},{"CollisionGroup","Default"},{"Color",C3b(163,162,165)},{"FrontSurface",EN("SurfaceType",0)},{"LeftSurface",EN("SurfaceType",0)},{"Locked",true},{"Massless",true},{"Material",EN("Material",256)},{"Reflectance",0},{"RightSurface",EN("SurfaceType",0)},{"SerializedOverrides",""},{"TopSurface",EN("SurfaceType",0)},{"Transparency",1},{"Shape",EN("PartType",1)},{"Size",V3(1,2,1)},{"CFrame",CF(-2143.992431640625,-399,45.470001220703125,-4.371138828673793e-08,0,1,0,0.9999999403953552,0,-1,0,-4.371138828673793e-08)}}},
 {37,"Model",34,{{"Name","Model"},{"LevelOfDetail",EN("ModelLevelOfDetail",0)},{"ModelStreamingMode",EN("ModelStreamingMode",0)},{"SerializedOverrides",""}}},
 {38,"MeshPart",37,{{"MeshId","rbxassetid://2709409610"},{"Name","Meshes/Raptor_Claw"},{"Anchored",true},{"BackSurface",EN("SurfaceType",0)},{"BottomSurface",EN("SurfaceType",0)},{"CanCollide",false},{"CanQuery",true},{"CanTouch",true},{"CastShadow",true},{"CollisionGroup","Default"},{"Color",C3b(17,17,17)},{"DoubleSided",false},{"FrontSurface",EN("SurfaceType",0)},{"InitialSize",V3(11.662220001220703,50.22909927368164,67.408203125)},{"LeftSurface",EN("SurfaceType",0)},{"Locked",false},{"Massless",true},{"Material",EN("Material",1568)},{"Reflectance",0},{"RenderFidelity",EN("RenderFidelity",1)},{"RightSurface",EN("SurfaceType",0)},{"SerializedOverrides",""},{"TopSurface",EN("SurfaceType",0)},{"Transparency",0},{"Size",V3(0.1166222020983696,0.30229103565216064,0.7740820646286011)},{"CFrame",CF(-2144.242431640625,-399.4068603515625,45.563751220703125,-0.0784708708524704,-0.9621027112007141,-0.26115238666534424,0.06698719412088394,-0.2664567828178406,0.961516261100769,-0.9946631789207458,0.057957157492637634,0.0853576809167862)}}},
@@ -57,7 +57,7 @@ local NODES = {
 {40,"MeshPart",37,{{"MeshId","rbxassetid://2709409610"},{"Name","Meshes/Raptor_Claw"},{"Anchored",true},{"BackSurface",EN("SurfaceType",0)},{"BottomSurface",EN("SurfaceType",0)},{"CanCollide",false},{"CanQuery",true},{"CanTouch",true},{"CastShadow",true},{"CollisionGroup","Default"},{"Color",C3b(17,17,17)},{"DoubleSided",false},{"FrontSurface",EN("SurfaceType",0)},{"InitialSize",V3(11.662220001220703,50.22909927368164,67.408203125)},{"LeftSurface",EN("SurfaceType",0)},{"Locked",false},{"Massless",true},{"Material",EN("Material",1568)},{"Reflectance",0},{"RenderFidelity",EN("RenderFidelity",1)},{"RightSurface",EN("SurfaceType",0)},{"SerializedOverrides",""},{"TopSurface",EN("SurfaceType",0)},{"Transparency",0},{"Size",V3(0.1166222020983696,0.30229103565216064,0.7740820646286011)},{"CFrame",CF(-2144.086181640625,-399.1889953613281,45.220001220703125,0.3252420425415039,-0.9160735607147217,-0.2345775067806244,-0.12940947711467743,-0.2888488471508026,0.9485881328582764,-0.9367340207099915,-0.27816420793533325,-0.21249446272850037)}}},
 {41,"MeshPart",37,{{"MeshId","rbxassetid://2709409610"},{"Name","Meshes/Raptor_Claw"},{"Anchored",true},{"BackSurface",EN("SurfaceType",0)},{"BottomSurface",EN("SurfaceType",0)},{"CanCollide",false},{"CanQuery",true},{"CanTouch",true},{"CastShadow",true},{"CollisionGroup","Default"},{"Color",C3b(17,17,17)},{"DoubleSided",false},{"FrontSurface",EN("SurfaceType",0)},{"InitialSize",V3(11.662220001220703,50.22909927368164,67.408203125)},{"LeftSurface",EN("SurfaceType",0)},{"Locked",false},{"Massless",true},{"Material",EN("Material",1568)},{"Reflectance",0},{"RenderFidelity",EN("RenderFidelity",1)},{"RightSurface",EN("SurfaceType",0)},{"SerializedOverrides",""},{"TopSurface",EN("SurfaceType",0)},{"Transparency",0},{"Size",V3(0.1166222020983696,0.30229103565216064,0.7740820646286011)},{"CFrame",CF(-2144.242431640625,-399.4068603515625,45.376251220703125,0.07847046852111816,-0.9621027112007141,-0.261152446269989,-0.06698722392320633,-0.2664567828178406,0.961516261100769,-0.9946632385253906,-0.0579567551612854,-0.08535759150981903)}}},
 {42,"Model",33,{{"Name","LeftClaw"},{"LevelOfDetail",EN("ModelLevelOfDetail",0)},{"ModelStreamingMode",EN("ModelStreamingMode",0)},{"SerializedOverrides",""}}},
-{43,"MeshPart",42,{{"MeshId","rbxassetid://105262978"},{"Name","MeshPart"},{"Anchored",true},{"BackSurface",EN("SurfaceType",0)},{"BottomSurface",EN("SurfaceType",0)},{"CanCollide",false},{"CanQuery",true},{"CanTouch",true},{"CastShadow",true},{"CollisionGroup","Default"},{"Color",C3b(110,153,202)},{"DoubleSided",false},{"FrontSurface",EN("SurfaceType",0)},{"InitialSize",V3(1.0080749988555908,0.4271239936351776,1.4711500406265259)},{"LeftSurface",EN("SurfaceType",0)},{"Locked",true},{"Massless",true},{"Material",EN("Material",1568)},{"Reflectance",0},{"RenderFidelity",EN("RenderFidelity",1)},{"RightSurface",EN("SurfaceType",0)},{"SerializedOverrides",""},{"TopSurface",EN("SurfaceType",0)},{"Transparency",1},{"Size",V3(0.8080750107765198,0.4271239936351776,1.0711497068405151)},{"CFrame",CF(-2144.179931640625,-399.4068603515625,45.470001220703125,0,0,1,0,1,0,-1,0,0)}}},
+{43,"MeshPart",42,{{"MeshId","rbxassetid://105262978"},{"Name","MeshPart"},{"Anchored",true},{"BackSurface",EN("SurfaceType",0)},{"BottomSurface",EN("SurfaceType",0)},{"CanCollide",false},{"CanQuery",true},{"CanTouch",true},{"CastShadow",true},{"CollisionGroup","Default"},{"Color",C3b(110,153,202)},{"DoubleSided",false},{"FrontSurface",EN("SurfaceType",0)},{"InitialSize",V3(1.0080749988555908,0.4271239936351776,1.4711500406265259)},{"LeftSurface",EN("SurfaceType",0)},{"Locked",true},{"Massless",true},{"Material",EN("Material",1568)},{"Reflectance",0},{"RenderFidelity",EN("RenderFidelity",1)},{"RightSurface",EN("SurfaceType",0)},{"SerializedOverrides",""},{"TopSurface",EN("SurfaceType",0)},{"Transparency",1},{"Size",V3(0.8080750107765198,0.4271239936351776,1.0711497068405151)},{"CFrame",CF(-2144.179931640625,-399.4068603515625,45.470001220703125,0,-1,0,0,0,1,-1,0,0)}}},
 {44,"Part",42,{{"Name","Handle"},{"Anchored",true},{"BackSurface",EN("SurfaceType",0)},{"BottomSurface",EN("SurfaceType",0)},{"CanCollide",false},{"CanQuery",true},{"CanTouch",true},{"CastShadow",true},{"CollisionGroup","Default"},{"Color",C3b(163,162,165)},{"FrontSurface",EN("SurfaceType",0)},{"LeftSurface",EN("SurfaceType",0)},{"Locked",true},{"Massless",true},{"Material",EN("Material",256)},{"Reflectance",0},{"RightSurface",EN("SurfaceType",0)},{"SerializedOverrides",""},{"TopSurface",EN("SurfaceType",0)},{"Transparency",1},{"Shape",EN("PartType",1)},{"Size",V3(1,2,1)},{"CFrame",CF(-2143.992431640625,-399,45.470001220703125,-4.371138828673793e-08,0,1,0,0.9999999403953552,0,-1,0,-4.371138828673793e-08)}}},
 {45,"Model",42,{{"Name","Model"},{"LevelOfDetail",EN("ModelLevelOfDetail",0)},{"ModelStreamingMode",EN("ModelStreamingMode",0)},{"SerializedOverrides",""}}},
 {46,"MeshPart",45,{{"MeshId","rbxassetid://2709409610"},{"Name","Meshes/Raptor_Claw"},{"Anchored",true},{"BackSurface",EN("SurfaceType",0)},{"BottomSurface",EN("SurfaceType",0)},{"CanCollide",false},{"CanQuery",true},{"CanTouch",true},{"CastShadow",true},{"CollisionGroup","Default"},{"Color",C3b(17,17,17)},{"DoubleSided",false},{"FrontSurface",EN("SurfaceType",0)},{"InitialSize",V3(11.662220001220703,50.22909927368164,67.408203125)},{"LeftSurface",EN("SurfaceType",0)},{"Locked",false},{"Massless",true},{"Material",EN("Material",1568)},{"Reflectance",0},{"RenderFidelity",EN("RenderFidelity",1)},{"RightSurface",EN("SurfaceType",0)},{"SerializedOverrides",""},{"TopSurface",EN("SurfaceType",0)},{"Transparency",0},{"Size",V3(0.1166222020983696,0.30229103565216064,0.7740820646286011)},{"CFrame",CF(-2144.242431640625,-399.4068603515625,45.563751220703125,-0.0784708708524704,-0.9621027112007141,-0.26115238666534424,0.06698719412088394,-0.2664567828178406,0.961516261100769,-0.9946631789207458,0.057957157492637634,0.0853576809167862)}}},
@@ -144,6 +144,8 @@ local NODES = {
 local PRIMARY = {}
 
 local PIVOT = {[3]=CF(7.231065814815245e-39,-2.4063751198563478e-35,65537.515625,0,-1,0,0,0,-1,1,0,0),[5]=CF(5.839628287783882e-38,-2.4063751198563478e-35,65537.515625,-3.396272859390592e-06,9.983360804710628e-10,-1,9.687160940075046e-08,-1,-1.4125950409393795e-10,-1,-9.80517000925829e-08,3.396272859390592e-06),[12]=CF(1.775568646498304e-19,-2.456251408298641e-35,82607.515625,-3.396272859390592e-06,9.983360804710628e-10,-1,9.687160940075046e-08,-1,-1.4125950409393795e-10,-1,-9.80517000925829e-08,3.396272859390592e-06),[13]=CF(8.93367825938185e-07,-2.4063751198563478e-35,65537.515625,-3.396272859390592e-06,9.983360804710628e-10,-1,9.687160940075046e-08,-1,-1.4125950409393795e-10,-1,-9.80517000925829e-08,3.396272859390592e-06),[18]=CF(2.4715343537660494e+19,-2.456251408298641e-35,82607.515625,-3.396272859390592e-06,9.983360804710628e-10,-1,9.687160940075046e-08,-1,-1.4125950409393795e-10,-1,-9.80517000925829e-08,3.396272859390592e-06),[19]=CF(4.1656849703031185e-07,-87962540834816,-8.60966910773166e+16,-3.396272859390592e-06,9.983360804710628e-10,-1,9.687160940075046e-08,-1,-1.4125950409393795e-10,-1,-9.80517000925829e-08,3.396272859390592e-06),[27]=CF(6.141380204063136e-30,-87962540834816,-8.60966910773166e+16,-3.396272859390592e-06,9.983360804710628e-10,-1,9.687160940075046e-08,-1,-1.4125950409393795e-10,-1,-9.80517000925829e-08,3.396272859390592e-06),[28]=CF(-14449.255859375,1.3913826340287707e-30,1.4039832179620865e-19,-3.396272859390592e-06,9.983360804710628e-10,-1,9.687160940075046e-08,-1,-1.4125950409393795e-10,-1,-9.80517000925829e-08,3.396272859390592e-06),[33]=CF(-9.567059580488253e+18,1.3913826340287707e-30,1.4039832179620865e-19,-3.396272859390592e-06,9.983360804710628e-10,-1,9.687160940075046e-08,-1,-1.4125950409393795e-10,-1,-9.80517000925829e-08,3.396272859390592e-06),[34]=CF(4.715566948152241e+22,7.502319814342807e+37,1.2075818201166835e-31,-4.371138828673793e-08,0,1,0,0.9999999403953552,0,-1,0,-4.371138828673793e-08),[37]=CF(1.4441875636433715e+17,7.502319814342807e+37,1.2075818201166835e-31,-4.371138828673793e-08,0,1,0,0.9999999403953552,0,-1,0,-4.371138828673793e-08),[42]=CF(-29395468,5.975942909375907e-21,-1.4039830887151158e-19,-0.3252420425415039,-0.9160736203193665,-0.23457752168178558,0.12940937280654907,-0.2888488173484802,0.9485881924629211,-0.9367340207099915,0.278164267539978,0.21249432861804962),[45]=CF(-1.65206174051483e+19,5.975942909375907e-21,-1.4039830887151158e-19,-4.371138828673793e-08,0,1,0,0.9999999403953552,0,-1,0,-4.371138828673793e-08),[93]=CF(-14632198,6.416619405952284e-12,1.2075818201166835e-31,-0.3252420425415039,-0.9160736203193665,-0.23457752168178558,0.12940937280654907,-0.2888488173484802,0.9485881924629211,-0.9367340207099915,0.278164267539978,0.21249432861804962),[94]=CF(-4.59697944287711e-25,6.416619405952284e-12,1.2075818201166835e-31,-0.9150392413139343,-0.27366188168525696,-0.2963317036628723,0.07674901187419891,-0.8393499255180359,0.5381461381912231,-0.39599609375,0.46968162059783936,0.7890414595603943)}
+
+local REFS = {}
 
 local MAIN = 1
 
@@ -3281,8 +3283,8 @@ KeyDownF=function(key)
 				Poof.CFrame = root.CFrame * CFrame.Angles(0,0,math.rad(90))
 				Poof.CFrame = Poof.CFrame * CFrame.new(0,0,-2)
 				RootPart.Anchored = true
-				RootPart.CFrame = root.CFrame * CFrame.new(0,-0.2,0) * angles(math.rad(-90),0,0)
-				RootPart.CFrame = RootPart.CFrame * CFrame.new(0,1.5,0) * angles(0,math.rad(180),0)
+				local _ = root.CFrame * CFrame.new(0,-0.2,0) * angles(math.rad(-90),0,0)
+				local _ = RootPart.CFrame * CFrame.new(0,1.5,0) * angles(0,math.rad(180),0)
 				coroutine.resume(coroutine.create(function()
 					wait(0.3)
 					ParticleEmitter1.Enabled = false
@@ -3480,7 +3482,7 @@ KeyDownF=function(key)
 				wait(9)
 				attack = false
 				ParticleEmitter1.Enabled = true
-				RootPart.CFrame = beforecframe
+				local _ = beforecframe
 				RootPart.Anchored = false
 				coroutine.resume(coroutine.create(function()
 					wait(0.3)
@@ -3553,8 +3555,8 @@ KeyDownF=function(key)
 				Poof.CFrame = root.CFrame * CFrame.Angles(0,0,math.rad(90))
 				Poof.CFrame = Poof.CFrame * CFrame.new(0,0,-2)
 				RootPart.Anchored = true
-				RootPart.CFrame = root.CFrame * CFrame.new(0,-0.2,0) * angles(math.rad(-90),0,0)
-				RootPart.CFrame = RootPart.CFrame * CFrame.new(0,1.5,0) * angles(0,math.rad(180),0)
+				local _ = root.CFrame * CFrame.new(0,-0.2,0) * angles(math.rad(-90),0,0)
+				local _ = RootPart.CFrame * CFrame.new(0,1.5,0) * angles(0,math.rad(180),0)
 				coroutine.resume(coroutine.create(function()
 					wait(0.3)
 					ParticleEmitter1.Enabled = false
@@ -3629,7 +3631,7 @@ KeyDownF=function(key)
 				wait(0.1)
 				attack = false
 				ParticleEmitter1.Enabled = true
-				RootPart.CFrame = beforecframe
+				local _ = beforecframe
 				RootPart.Anchored = false
 				coroutine.resume(coroutine.create(function()
 					wait(0.3)
@@ -3744,8 +3746,8 @@ KeyDownF=function(key)
 				Poof.CFrame = root.CFrame * CFrame.Angles(0,0,math.rad(90))
 				Poof.CFrame = Poof.CFrame * CFrame.new(0,0,-2)
 				RootPart.Anchored = true
-				RootPart.CFrame = root.CFrame * CFrame.new(0,-0.2,0) * angles(math.rad(-90),0,0)
-				RootPart.CFrame = RootPart.CFrame * CFrame.new(0,1.5,0) * angles(0,math.rad(180),0)
+				local _ = root.CFrame * CFrame.new(0,-0.2,0) * angles(math.rad(-90),0,0)
+				local _ = RootPart.CFrame * CFrame.new(0,1.5,0) * angles(0,math.rad(180),0)
 				coroutine.resume(coroutine.create(function()
 					wait(0.3)
 					ParticleEmitter1.Enabled = false
@@ -3999,7 +4001,7 @@ KeyDownF=function(key)
 				wait(0.5)
 				attack = false
 				ParticleEmitter1.Enabled = true
-				RootPart.CFrame = beforecframe
+				local _ = beforecframe
 				RootPart.Anchored = false
 				coroutine.resume(coroutine.create(function()
 					wait(0.3)
@@ -13753,6 +13755,9 @@ for _, n in ipairs(NODES) do
 		for _, p in ipairs(props) do setp(inst, p[1], p[2]) end
 	end
 end
+for _, r in ipairs(REFS) do
+	if created[r[1]] and created[r[3]] then pcall(function() created[r[1]][r[2]] = created[r[3]] end) end
+end
 for id, pid in pairs(PRIMARY) do
 	if created[id] and created[pid] then pcall(function() created[id].PrimaryPart = created[pid] end) end
 end
@@ -13873,6 +13878,39 @@ task.spawn(function()
 	local ok, e = pcall(runSource, mainInst)
 	if not ok then warn("White neko main:", e) end
 end)
+
+----------------------------------------------------------------------
+-- anti-teleport: if anything yanks the character away (welds to far template parts, etc.) put it back
+----------------------------------------------------------------------
+do
+	local hrp = Character:FindFirstChild("HumanoidRootPart")
+	if hrp then
+		local last = hrp.CFrame
+		RunService.Heartbeat:Connect(function()
+			local r = Character:FindFirstChild("HumanoidRootPart")
+			if not r then return end
+			local cf = r.CFrame
+			if (cf.Position - last.Position).Magnitude > 50 or cf.Position.Y < workspace.FallenPartsDestroyHeight + 100 then
+				r.AssemblyLinearVelocity = Vector3.zero
+				r.AssemblyAngularVelocity = Vector3.zero
+				r.CFrame = last
+			else
+				last = cf
+			end
+		end)
+		-- an anchored template part welded to you would freeze/pull you: free it
+		task.spawn(function()
+			while Character.Parent do
+				pcall(function()
+					for _, p in ipairs(hrp:GetConnectedParts(true)) do
+						if p ~= hrp and p.Anchored then p.Anchored = false end
+					end
+				end)
+				task.wait(0.5)
+			end
+		end)
+	end
+end
 
 ----------------------------------------------------------------------
 -- input: same requests the original Keys LocalScript sent to the server
