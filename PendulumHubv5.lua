@@ -590,6 +590,11 @@ cwScriptsTab:NewButton('Neko Veil', 'So many nekos ohhhh.', function()
     end
 end)
 
+		cwScriptsTab:NewButton('Neko Femboy', 'It took a little to make this.', function()
+			loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+			loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Pandora%20Neko.lua'))()	
+		end)
+
 		cwScriptsTab:NewButton('Road Rogue', 'vroom vroom', function()
 		    loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
 			loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Roadrogue.lua'))()	
