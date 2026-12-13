@@ -1,6 +1,6 @@
 --[[
-  Credits to ellernate.lol
-  Keys: Q E Y B R F K Z X C V T U J G H P M N
+  Made by ellernate.lol
+  Keys: Q E Y B R F K Z X C V T U J G H P M N + new emotes 1-9
 ]]
 local Players = game:GetService("Players")
 local UIS = game:GetService("UserInputService")
@@ -3066,7 +3066,105 @@ KeyUpF=function(key)
 end
 
 
+-- ===== extra emotes: keys 1-9, 0, I, O, L (added) =====
+Z6 = {0,0,0,0,0,0}
+EMX_RESET = {t=0.35, RJ=Z6, Neck=Z6, RW=Z6, LW=Z6, RH=Z6, LH=Z6}
+EMX_DEFS = {
+	["1"] = {repeats=4, steps={ -- wave
+		{t=0.25, RJ=Z6, Neck={0,0,0,0,0,12}, RW={0,0,0,0,0,150}},
+		{t=0.25, RW={0,0,0,0,0,170}},
+		{t=0.25, RW={0,0,0,0,0,135}},
+	}},
+	["2"] = {repeats=5, steps={ -- sway dance
+		{t=0.3, RJ={0,-0.15,0,0,0,18}, Neck={0,0,0,0,0,-12}, RW={0,0,0,0,0,70}, LW={0,0,0,0,0,-15}, RH=Z6, LH={0,0,0,-25,0,0}},
+		{t=0.3, RJ={0,0,0,0,0,-18}, Neck={0,0,0,0,0,12}, RW={0,0,0,0,0,15}, LW={0,0,0,0,0,-70}, RH={0,0,0,-25,0,0}, LH=Z6},
+	}},
+	["3"] = {repeats=6, steps={ -- hands-up bounce
+		{t=0.22, RJ={0,-0.3,0,0,0,0}, Neck={0,0,0,-10,0,0}, RW={0,0,0,0,0,150}, LW={0,0,0,0,0,-150}, RH={0,0,0,15,0,8}, LH={0,0,0,15,0,-8}},
+		{t=0.22, RJ={0,0.1,0,0,0,0}, Neck={0,0,0,10,0,0}, RW={0,0,0,0,0,120}, LW={0,0,0,0,0,-120}, RH=Z6, LH=Z6},
+	}},
+	["4"] = {repeats=2, steps={ -- spin
+		{t=0.12, style="Linear", RJ={0,0.2,0,0,0,90}, RW={0,0,0,0,0,90}, LW={0,0,0,0,0,-90}},
+		{t=0.12, style="Linear", RJ={0,0.2,0,0,0,180}},
+		{t=0.12, style="Linear", RJ={0,0.2,0,0,0,270}},
+		{t=0.12, style="Linear", RJ={0,0.2,0,0,0,360}},
+		{t=0.05, style="Linear", RJ=Z6},
+	}},
+	["5"] = {repeats=1, steps={ -- bow
+		{t=0.5, RJ={0,0,0,45,0,0}, Neck={0,0,0,15,0,0}, RH={0,0,0,-45,0,0}, LH={0,0,0,-45,0,0}, RW={0,0,0,-45,0,0}, LW={0,0,0,-45,0,0}},
+		{t=0.9},
+	}},
+	["6"] = {repeats=1, steps={ -- sit
+		{t=0.4, RJ={0,-1.6,0,0,0,0}, RH={0,0,0,90,0,0}, LH={0,0,0,90,0,0}, RW={0,0,0,15,0,12}, LW={0,0,0,15,0,-12}},
+		{t=2.8},
+	}},
+	["7"] = {repeats=3, steps={ -- cheer
+		{t=0.2, RJ={0,0.7,0,0,0,0}, RW={0,0,0,0,0,160}, LW={0,0,0,0,0,-160}, RH={0,0,0,20,0,0}, LH={0,0,0,-10,0,0}},
+		{t=0.2, RJ={0,-0.2,0,0,0,0}, RW={0,0,0,0,0,125}, LW={0,0,0,0,0,-125}, RH=Z6, LH=Z6},
+	}},
+	["8"] = {repeats=2, steps={ -- kicks
+		{t=0.15, RJ={0,0,0,-12,0,0}, RH={0,0,0,80,0,0}, LH=Z6, RW={0,0,0,0,0,-30}, LW={0,0,0,0,0,40}},
+		{t=0.25},
+		{t=0.15, RJ=Z6, RH=Z6},
+		{t=0.15, RJ={0,0,0,-12,0,0}, LH={0,0,0,80,0,0}, RW={0,0,0,0,0,-40}, LW={0,0,0,0,0,30}},
+		{t=0.25},
+		{t=0.15, RJ=Z6, LH=Z6},
+	}},
+	["9"] = {repeats=6, steps={ -- floss
+		{t=0.18, RJ={0,0,0,0,12,0}, RW={0,0,0,60,0,0}, LW={0,0,0,-60,0,0}, RH={0,0,0,0,0,8}, LH={0,0,0,0,0,8}},
+		{t=0.18, RJ={0,0,0,0,-12,0}, RW={0,0,0,-60,0,0}, LW={0,0,0,60,0,0}, RH={0,0,0,0,0,-8}, LH={0,0,0,0,0,-8}},
+	}},
+	["0"] = {repeats=1, steps={ -- nap
+		{t=0.6, RJ={0,-2.5,0,-90,0,0}, RW={0,0,0,0,0,10}, LW={0,0,0,0,0,-10}},
+		{t=3.5},
+	}},
+	["i"] = {repeats=1, steps={ -- shy
+		{t=0.5, RJ={0,0,0,6,0,0}, Neck={0,0,0,28,0,12}, RW={0,0,0,50,0,-28}, LW={0,0,0,50,0,28}, RH={0,0,0,-6,0,-10}, LH={0,0,0,-6,0,10}},
+		{t=2.2},
+	}},
+	["o"] = {repeats=6, steps={ -- clap
+		{t=0.12, RJ=Z6, RW={0,0,0,85,0,-30}, LW={0,0,0,85,0,30}},
+		{t=0.12, RW={0,0,0,85,0,-4}, LW={0,0,0,85,0,4}},
+	}},
+	["l"] = {repeats=4, steps={ -- happy hop
+		{t=0.18, RJ={0,0.8,0,0,0,0}, RW={0,0,0,0,0,30}, LW={0,0,0,0,0,-30}, RH={0,0,0,-18,0,0}, LH={0,0,0,-18,0,0}},
+		{t=0.18, RJ=Z6, RW=Z6, LW=Z6, RH=Z6, LH=Z6},
+	}},
+}
+function EMX_POSE(p)
+	local t = p.t or 0.3
+	local st = p.style or "Quad"
+	local mr = math.rad
+	local function A(a) return angles(mr(a[4]), mr(a[5]), mr(a[6])) end
+	if p.RJ then SetTween(RJW, {C0 = CFrame.new(p.RJ[1], p.RJ[2], p.RJ[3]) * RootCF * A(p.RJ)}, st, "InOut", t) end
+	if p.Neck then SetTween(NeckW, {C0 = NeckCF * CFrame.new(p.Neck[1], p.Neck[2], p.Neck[3]) * A(p.Neck)}, st, "InOut", t) end
+	if p.RW then SetTween(RW, {C0 = CFrame.new(1.5 + p.RW[1], 0.5 + p.RW[2], p.RW[3]) * A(p.RW)}, st, "InOut", t) end
+	if p.LW then SetTween(LW, {C0 = CFrame.new(-1.5 + p.LW[1], 0.5 + p.LW[2], p.LW[3]) * A(p.LW)}, st, "InOut", t) end
+	if p.RH then SetTween(RH, {C0 = CFrame.new(0.5 + p.RH[1], -1 + p.RH[2], p.RH[3]) * A(p.RH)}, st, "InOut", t) end
+	if p.LH then SetTween(LH, {C0 = CFrame.new(-0.5 + p.LH[1], -1 + p.LH[2], p.LH[3]) * A(p.LH)}, st, "InOut", t) end
+	wait(t)
+end
+function EMX_RUN(key)
+	local def = EMX_DEFS[key]
+	if not def then return false end
+	if attack == false and agresive == false then
+		attack = true
+		RootPart.Anchored = true
+		pcall(function()
+			for _ = 1, def.repeats or 1 do
+				for _, p in ipairs(def.steps) do EMX_POSE(p) end
+			end
+			EMX_POSE(EMX_RESET)
+		end)
+		attack = false
+		RootPart.Anchored = false
+	end
+	return true
+end
+-- ===== end extra emotes =====
+
 KeyDownF=function(key)
+	if EMX_RUN(key) then return end
 	if  key == "f"   and attack == false and pantdown == false then
 		--Attack1()
 		if agresive == false then 
