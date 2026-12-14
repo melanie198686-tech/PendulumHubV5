@@ -483,6 +483,14 @@ end
 		OMGFESEX:NewButton('Blowjob', 'girl sex', function()
 			loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/sucker/refs/heads/main/README.md'))()	
 		end)
+
+		OMGFESEX:NewButton('"Pushups', 'boy sex', function()
+			loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Pushups.lua'))()	
+		end)
+
+		OMGFESEX:NewButton('"Strong Pushups', 'STRONG MEN sex', function()
+			loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/strongpushup.lua'))()	
+		end)
 	end
 	
 	
