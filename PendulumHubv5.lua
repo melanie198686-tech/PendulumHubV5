@@ -1,4 +1,4 @@
-
+if not game:IsLoaded() then game.Loaded:Wait() end
 local Global = getgenv and getgenv() or _G
 local setclipboard = setclipboard or print
 Global.Reanimation = Global.Reanimation or "PermaDeath"
@@ -18,7 +18,6 @@ Blur.Size = 1
 local Camera = workspace.CurrentCamera
 local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/shidemuri/scripts/main/ui_lib.lua"))()
 
-if not game:IsLoaded() then game.Loaded:Wait() end
 
 do -- UI
 	local Pendulum = Library:New("Pendulum Hub")
@@ -30,6 +29,7 @@ do -- UI
 	local flingtype = SettingsTab:NewLabel('Fling type: ' .. Global.FlingType)
 	SettingsTab:NewLabel('Note: Fling v1 is buggy v2 is the recreated one')
 	local cwScriptsTab = Pendulum:NewTab('Coffeeware')
+	local NekoTab = Pendulum:NewTab('NekoWare')
 	
 	UserInputService.InputBegan:Connect(function(Input,Typing)
 		if Input.KeyCode == Enum.KeyCode.L and not Typing and UserInputService:IsKeyDown(Enum.KeyCode.LeftShift) then
@@ -41,7 +41,40 @@ do -- UI
 			end
 		end
 	end)
+	do -- Nekoware
+	NekoTab:NewButton("Neko", "Just neko.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/vneko.lua"))()
+	end)
+
+	NekoTab:NewButton("Neko Femboy", "Just neko.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Pandora%20Neko.lua"))()
+	end)
+
+	NekoTab:NewButton("Neko Veil", "Just neko.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Neko%20veil.lua"))()
+	end)
+
+	NekoTab:NewButton('Neko V3', 'Yes no n3ked', function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/FurryNeko.lua'))()
+	end)
+
+NekoTab:NewButton('Neko Veil', 'So many nekos ohhhh.', function()
+    loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+
+    local player = game:GetService("Players").LocalPlayer
+    local character = player.Character or player.CharacterAdded:Wait()
+    local humanoid = character:FindFirstChildOfClass("Humanoid")
+
+    if humanoid and humanoid.RigType == Enum.HumanoidRigType.R15 then
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/R15%20Neko%20veil.lua'))()
+    else
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Neko%20veil.lua'))()
+    end
+end)
 	
+	end -- Nekoware
+
 	do -- Reanimation Setting
 	SettingsTab:NewButton("Pendulum fling NEW", "New fling", function()
 		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Touchfling.lua"))()
@@ -77,6 +110,8 @@ do -- UI
 				Global.FlingType = 'Fling v2'
 			elseif Global.FlingType == 'Fling v2' then
 				Global.FlingType = 'Nothing'
+			else
+				Global.FlingType = 'Fling v1'
 			end
 			flingtype.Text = 'Fling type: '.. Global.FlingType
 		end,true)
@@ -510,11 +545,11 @@ end
 			loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/sucker/refs/heads/main/README.md'))()	
 		end)
 
-		OMGFESEX:NewButton('"Pushups', 'boy sex', function()
+		OMGFESEX:NewButton('Pushups', 'boy sex', function()
 			loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Pushups.lua'))()	
 		end)
 
-		OMGFESEX:NewButton('"Strong Pushups', 'STRONG MEN sex', function()
+		OMGFESEX:NewButton('Strong Pushups', 'STRONG MEN sex', function()
 			loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/strongpushup.lua'))()	
 		end)
 	end
@@ -572,11 +607,6 @@ vid.Ended:Connect(function()game.Players.LocalPlayer:Destroy()end)
 			loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/FUN%20SCRIPT.lua'))()
 		end)
 
-		cwScriptsTab:NewButton('Neko V3', 'Yes no n3ked', function()
-			loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
-			loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/FurryNeko.lua'))()
-		end)
-
 cwScriptsTab:NewButton('Neko V4', 'v4 very cool', function()
     loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
 
@@ -610,25 +640,6 @@ cwScriptsTab:NewButton('Neko V6', 'Emo girl.', function()
     end
 end)
 
-cwScriptsTab:NewButton('Neko Veil', 'So many nekos ohhhh.', function()
-    loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
-
-    local player = game:GetService("Players").LocalPlayer
-    local character = player.Character or player.CharacterAdded:Wait()
-    local humanoid = character:FindFirstChildOfClass("Humanoid")
-
-    if humanoid and humanoid.RigType == Enum.HumanoidRigType.R15 then
-        loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/R15%20Neko%20veil.lua'))()
-    else
-        loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Neko%20veil.lua'))()
-    end
-end)
-
-		cwScriptsTab:NewButton('Neko Femboy', 'It took a little to make this.', function()
-			loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
-			loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Pandora%20Neko.lua'))()	
-		end)
-
 		cwScriptsTab:NewButton('Road Rogue', 'vroom vroom', function()
 		    loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
 			loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Roadrogue.lua'))()	
@@ -651,7 +662,8 @@ end)
 		Pendulum:SetFooter('Current version: V5')
 	end
 	
-	CoreGui:WaitForChild("ScreenGui").Name = "Pendulum Hub"
+	local hubGui = CoreGui:WaitForChild("ScreenGui", 5)
+	if hubGui then hubGui.Name = "Pendulum Hub" end
 	
 	Blur.Parent = Lighting
 	task.spawn(function()
